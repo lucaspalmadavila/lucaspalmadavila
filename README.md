@@ -12,8 +12,8 @@ Trabalho com SQL e Python para construir fluxos de ETL, modelar dados e automati
 
 ## 🧭 Cases de Inteligência de Mercado
 
-### 🔹 Estudo de posicionamento em São Paulo (Home Care)
-- **Escopo:** estudo de posicionamento de market share que embasou a implantação da sede em São Paulo, no segmento de Home Care, usando a **Mintel** como base de dados.
+### 🔹 Estudo de posicionamento em São Paulo (Home Care & Personal Care)
+- **Escopo:** estudo de posicionamento de market share que embasou a implantação da sede em São Paulo, no segmento de Home Care e Personal Care, usando a **Mintel** como base de dados.
 - **Impacto:** alavancou as vendas em **30%**.
 - **Tecnologias:** Mintel, Excel avançado, Power BI.
 

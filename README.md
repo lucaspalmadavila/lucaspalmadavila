@@ -6,7 +6,7 @@ Transformo dados de mercado e de operação em decisões comerciais. Atuei como 
 
 Trabalho com SQL e Python para construir fluxos de ETL, modelar dados e automatizar análises, sempre ligando o número à decisão que ele apoia.
 
-📍 Viamão, RS
+📍 Porto Alegre, Rio grande do Sul 
 
 ---
 

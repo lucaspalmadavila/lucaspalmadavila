@@ -2,7 +2,7 @@
 
 **Analista de Dados | Business Intelligence | Inteligência de Mercado**
 
-Transformo dados de mercado e de operação em decisões comerciais. Atuei como Analista de Inteligência de Mercado Sênior, liderando market share, arquitetura de dados, dashboards em Power BI e indicadores de performance comercial, com suporte direto à diretoria.
+Transformo dados de mercado e de operação em decisões comerciais. Atuei como Analista de Inteligência de Mercado Sênior, liderando o setor de Inteligência de mercado, arquitetura de dados, dashboards em Power BI e indicadores de performance comercial, com suporte direto à diretoria.
 
 Trabalho com SQL e Python para construir fluxos de ETL, modelar dados e automatizar análises, sempre ligando o número à decisão que ele apoia.
 
@@ -28,7 +28,7 @@ Trabalho com SQL e Python para construir fluxos de ETL, modelar dados e automati
 
 ### 🔹 Automações e padronização de indicadores
 - **Escopo:** automação dos dados gerenciais e padronização de indicadores e KPIs entre as áreas.
-- **Impacto:** aumento de **83%** na visualização dos dados gerenciais.
+- **Impacto:** aumento na agilidade da visualização dos dados gerenciais em tempo real.
 - **Tecnologias:** Python, ETL, Power BI.
 
 ---
